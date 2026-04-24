@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Comme:wght@100..900&family=Funnel+Display:wght@300..800&family=Varela+Round&display=swap');
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  height: 100vh;
+  width: 90%;
+
+  /* background-color: rgba(5, 82, 177, 0.368); */
+  color: white;
+  font-family: "Varela Round", sans-serif;
+  font-size: 1.2rem;
+
+  border-radius: 0.8rem;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.cards{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+
+  width: 90%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 90%;
+}
+
+.Content {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  flex-direction: column;
+  padding-left: 2rem;
+}
+
+
+.rowContent {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.data{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+
+  gap: 0.5rem;
+}
+
+
+
